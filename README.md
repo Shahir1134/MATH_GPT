@@ -13,7 +13,9 @@ GPT-3 has approximately 175 billion parameters. MathGPT has approximately 10.7 m
 This is a task-specific arithmetic result, not a claim of overall superiority to GPT-3.
 
 ---
+## Benchmark results
 
+![MathGPT vs GPT-3 Arithmetic Benchmark](benchmark-results.png)
 ## Benchmark results
 
 | Task | MathGPT | GPT-3 |
